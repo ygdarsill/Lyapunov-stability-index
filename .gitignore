@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment
+.env
+**/.env
+
+# Python
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# ML artifacts
+ml/models/**/*.pt
+ml/models/**/*.pkl
+ml/models/**/*.h5
+ml/models/**/*.ckpt
+
+# Data
+data/**/*.csv
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
